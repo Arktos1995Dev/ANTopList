@@ -3,4 +3,6 @@ images/
 *.xlsx
 *.xls
 image-mapping.json
+.dev.vars
+.wrangler/
 

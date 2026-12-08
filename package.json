@@ -1,10 +1,12 @@
 {
   "name": "anime-image-downloader",
   "version": "1.0.0",
-  "description": "Скачивание изображений аниме из Excel файла",
-  "main": "server.js",
+  "description": "Anime list app deployed on Cloudflare Pages",
   "scripts": {
-    "start": "node server.js"
+    "start": "npx wrangler pages dev ./public",
+    "dev": "npx wrangler pages dev ./public",
+    "deploy": "npx wrangler pages deploy ./public --project-name=animetop",
+    "pages:build": "npx wrangler pages functions build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.89.0",
@@ -16,6 +18,6 @@
     "xlsx": "^0.18.5"
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=20.0.0"
   }
 }
